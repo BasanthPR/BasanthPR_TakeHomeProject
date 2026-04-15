@@ -1,0 +1,23 @@
+cluster,n_records,weighted_population,income_gt50k_pct,age_median,age_p25,age_p75,education_median,education_mode,pct_male,top_race,top_industry,mean_capital_flow,weeks_worked_median,top_employment
+0,201,317189,0.0,7.0,2.0,12.0,0.0,Children,62.2,White,Not in universe or children,0.0,0.0,Children or Armed Forces
+1,292,508334,0.0,4.0,2.0,7.0,0.0,Children,61.6,White,Not in universe or children,0.0,0.0,Children or Armed Forces
+2,456,908750,1.5,10.0,5.0,14.0,0.0,Children,55.3,Black,Not in universe or children,62.30921052631579,0.0,Children or Armed Forces
+3,224,412274,12.1,39.0,29.75,47.0,3.0,High school graduate,59.8,White,Public administration,667.1160714285714,52.0,Unemployed full-time
+4,215,355573,15.8,64.0,59.0,67.0,2.0,High school graduate,55.8,White,Not in universe or children,13207.879069767441,0.0,Children or Armed Forces
+5,272,476099,12.9,40.0,33.0,47.0,3.0,High school graduate,64.7,White,Agriculture,613.1544117647059,52.0,Children or Armed Forces
+6,316,595997,4.7,47.0,37.0,59.0,2.0,High school graduate,43.4,White,Not in universe or children,384.73417721518985,42.0,Children or Armed Forces
+7,500,782223,11.0,33.0,22.0,46.0,2.0,High school graduate,51.8,White,Not in universe or children,898.288,50.0,Children or Armed Forces
+8,245,404784,8.6,34.0,29.0,45.0,3.0,High school graduate,35.1,White,Not in universe or children,284.26938775510206,52.0,Children or Armed Forces
+9,246,404336,5.7,41.0,25.0,68.75,2.0,High school graduate,63.8,Asian or Pacific Islander,Not in universe or children,354.0284552845528,0.0,Not in labor force
+10,215,387405,7.0,36.0,30.0,43.5,2.0,High school graduate,17.7,White,Retail trade,437.2325581395349,52.0,Children or Armed Forces
+11,317,561101,11.0,41.0,33.0,48.0,4.0,Bachelors degree(BA AB BS),44.8,White,Education,258.74132492113563,52.0,Children or Armed Forces
+12,423,714432,2.4,73.0,65.0,80.0,2.0,High school graduate,17.0,White,Not in universe or children,524.8888888888889,0.0,Children or Armed Forces
+13,376,649954,3.2,46.0,34.0,52.0,2.0,High school graduate,31.6,White,Not in universe or children,355.4601063829787,3.5,Children or Armed Forces
+14,213,379564,0.0,20.0,18.0,22.0,2.0,Some college but no degree,55.9,White,Retail trade,63.8075117370892,42.0,Children or Armed Forces
+15,221,358783,5.0,72.0,68.0,76.0,2.0,High school graduate,48.9,White,Not in universe or children,1511.1538461538462,0.0,Children or Armed Forces
+16,272,461333,1.8,75.0,71.0,80.0,2.0,High school graduate,41.2,White,Not in universe or children,682.1066176470588,0.0,Not in labor force
+17,256,460475,1.2,20.0,17.75,23.0,2.0,High school graduate,50.0,White,Retail trade,16.40625,27.0,Full-time schedules
+18,444,798750,6.8,30.0,28.0,32.0,3.0,High school graduate,55.6,White,Retail trade,221.79504504504504,52.0,Children or Armed Forces
+19,703,1210828,21.6,45.0,39.0,49.0,3.0,High school graduate,55.2,White,Retail trade,713.7041251778094,52.0,Children or Armed Forces
+20,407,764456,6.4,30.0,26.0,36.0,3.0,High school graduate,59.2,White,Not in universe or children,552.5503685503686,52.0,Children or Armed Forces
+21,326,781157,1.8,27.0,20.0,37.0,2.0,High school graduate,48.5,Black,Not in universe or children,68.57055214723927,12.0,Children or Armed Forces

@@ -1,0 +1,4 @@
+model,roc_auc,pr_auc,precision,recall,f1,precision_at_5pct,precision_at_10pct
+Logistic Regression,0.943,0.6177,0.5136,0.6563,0.5763,0.6396,0.4669
+LightGBM,0.9507,0.6823,0.6285,0.6199,0.6242,0.7004,0.4932
+XGBoost,0.9487,0.673,0.6177,0.6281,0.6229,0.6932,0.4845

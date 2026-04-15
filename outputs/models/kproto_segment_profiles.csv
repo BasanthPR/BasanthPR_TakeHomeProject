@@ -1,0 +1,6 @@
+cluster,n_records,weighted_population,income_gt50k_pct,age_median,age_p25,age_p75,education_median,education_mode,pct_male,top_race,top_industry,mean_capital_flow,weeks_worked_median,top_employment
+0,427,747128,89.2,47.0,40.0,55.0,5.0,Bachelors degree(BA AB BS),79.4,White,Medical except hospital,103469.17096018736,52.0,Children or Armed Forces
+1,5299,9267124,26.3,48.0,38.0,64.0,3.0,High school graduate,65.4,White,Not in universe or children,6373.734666918286,52.0,Children or Armed Forces
+2,3463,6242223,27.5,41.0,31.0,53.0,3.0,High school graduate,72.0,White,Not in universe or children,-1880.5937048801618,52.0,Children or Armed Forces
+3,188613,327925624,4.4,32.0,14.0,49.0,2.0,Children,46.7,White,Not in universe or children,70.35681527784405,1.0,Children or Armed Forces
+4,1721,3063791,77.2,50.0,41.0,62.0,5.0,Bachelors degree(BA AB BS),70.1,White,Not in universe or children,19749.96687972109,52.0,Children or Armed Forces
